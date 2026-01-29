@@ -4,7 +4,8 @@
 	<PropertyGroup>
 		<IcuVersion>70</IcuVersion>
 
-		<fwrt>$([System.IO.Directory]::GetParent($(MSBuildProjectDirectory)))</fwrt>
+		<!-- Disabled for Mono xbuild compatibility - using fallback -->
+		<!-- <fwrt>$([System.IO.Directory]::GetParent($(MSBuildProjectDirectory)))</fwrt> -->
 		<fwrt Condition="'$(fwrt)' == ''">$(MSBuildThisFileDirectory)..</fwrt>
 	</PropertyGroup>
 
